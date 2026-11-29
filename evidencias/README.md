@@ -1,1 +1,0 @@
-Evidencias del Hito final.
